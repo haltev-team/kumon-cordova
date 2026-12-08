@@ -157,7 +157,7 @@ const branchSection = facts.length ? `<section class="branch block-ink" style="-
 
 const ornament = (className, path) => `<svg class="photo-ornament ${className}" viewBox="0 0 64 64" aria-hidden="true" focusable="false">${path}</svg>`
 const heroPhoto = existsSync(new URL('./assets/hero-kumon.png', import.meta.url)) ? `<div class="hero-visual">
-  <img class="hero-photo" src="/assets/hero-kumon.png" width="1919" height="1280" alt="Anak dengan tas Kumon membuka pintu pusat belajar" fetchpriority="high">
+  <div class="hero-photo-frame"><img class="hero-photo" src="/assets/hero-kumon.png" width="1919" height="1280" alt="Anak dengan tas Kumon membuka pintu pusat belajar" fetchpriority="high"></div>
   ${ornament('photo-spark', '<path d="M32 3c1 17 8 24 29 29-21 5-28 12-29 29C31 44 24 37 3 32 24 27 31 20 32 3Z"/>')}
   ${ornament('photo-orbit', '<circle cx="32" cy="32" r="17"/><ellipse cx="32" cy="32" rx="30" ry="9" transform="rotate(-28 32 32)"/>')}
   ${art.heroStars}
